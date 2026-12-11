@@ -20,6 +20,13 @@ class Customer{
         this-> balance = balance;
     }
 
+    //copy constructor.
+    Customer(Customer &B){
+        name = B.name;
+        account_number = B.account_number;
+        balance = B.balance;
+    }
+
     void display(){
         cout<< "Account Holder name: "<< name << " Account number: "<< account_number << " Balance: "<< balance<<endl;
     }
@@ -31,4 +38,6 @@ int main(){
     a1.display();
     Customer a2("Rose", 29349303, 19034);
     a2.display();
+    Customer a3(a2);
+    a3.display();
 }
