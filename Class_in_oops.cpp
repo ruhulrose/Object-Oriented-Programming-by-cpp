@@ -29,7 +29,10 @@ int main(){
     << student2.roll<<" and his grade is "<< student2.grade<<endl;
 }*/
 
-class Student{
+
+
+// private modifier
+/*class Student{
     private:
     string name, grade;
     int age, roll;
@@ -72,4 +75,24 @@ int main(){
 
     cout<< s1.getname() <<"'s age is "<< s1.getage() << ". His roll is "
     << s1.getroll()<<" and his grade is "<< s1.getgrade()<<endl;
+}*/
+
+class Student{
+    public:
+    string name, grade;
+    int age, roll;
+};
+
+int main(){
+    Student *s = new Student;
+    (*s).name = "Rose";
+    (*s).age = 20;
+    (*s).roll = 001;
+    (*s).grade = "A+";
+
+    cout<< s->name<<endl;
+    cout<< s->age<<endl;
+    cout<< s->roll<<endl;
+    cout<< s->grade<<endl;
+
 }
